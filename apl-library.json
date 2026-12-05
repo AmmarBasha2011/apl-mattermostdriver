@@ -1,0 +1,20 @@
+{
+  "name": "mattermostdriver",
+  "package": "mattermostdriver",
+  "version": "1.0.0",
+  "title": "مكتبة mattermostdriver — مكتبة mattermostdriver للغة APL للغة APL",
+  "description": "مكتبة mattermostdriver للغة APL. كلمات عربية للغة APL تلف حزمة mattermostdriver.",
+  "entry": "mattermostdriver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mattermostdriver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mattermostdriver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mattermostdriver"
+}
